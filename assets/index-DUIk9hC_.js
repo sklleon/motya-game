@@ -33,8 +33,10 @@ var se=Math.pow;var m=(e,t,n)=>new Promise((s,a)=>{var o=u=>{try{l(n.next(u))}ca
         <span class="bk-pet">🔒</span><small class="bk-name">???</small>
       </div>`}).join("");p("screen").innerHTML=`
     <div class="page">
-      <h2 class="page-h">📖 Книга Пород</h2>
-      <p class="page-sub">Открыто ${e.size} из ${v} пород</p>
+      <div class="page-head">
+        <h2 class="page-h">📖 Книга Пород</h2>
+        <p class="page-sub">Открыто ${e.size} из ${v} пород</p>
+      </div>
       <div class="bk-grid">${t}</div>
       <p class="page-note">Слей собак, чтобы открыть новую породу — она останется в книге навсегда.</p>
     </div>`,p("screen").querySelectorAll(".bk-card.open").forEach(a=>{a.addEventListener("click",()=>At(Number(a.dataset.lvl)))})}function At(e){var c;const t=$[e],n=d("breed."+t),s=k[e]?`<img class="bf-pet" src="${M(e)}" alt="" draggable="false">`:`<span class="bf-pet">${O[e]}</span>`,a=document.createElement("div");a.className="overlay",a.innerHTML=`
@@ -46,7 +48,7 @@ var se=Math.pow;var m=(e,t,n)=>new Promise((s,a)=>{var o=u=>{try{l(n.next(u))}ca
       <p class="bf-fact">${(c=it[t])!=null?c:""}</p>
     </div>`;const o=()=>a.remove();a.addEventListener("click",l=>{l.target===a&&o()}),a.querySelector(".bf-x").addEventListener("click",o),document.body.appendChild(a)}function xt(){p("screen").innerHTML=`
     <div class="page">
-      <h2 class="page-h">🛍️ Магазин</h2>
+      <div class="page-head"><h2 class="page-h">🛍️ Магазин</h2></div>
       <div class="shop-soon">
         <span class="shop-emoji">🚧</span>
         <p>Скоро здесь появятся кристаллы, ускорители и наборы костей.</p>
@@ -54,7 +56,7 @@ var se=Math.pow;var m=(e,t,n)=>new Promise((s,a)=>{var o=u=>{try{l(n.next(u))}ca
       </div>
     </div>`}function Ce(){var K,X,z,Z,Q,ee,te,ne;if(h!=="profile")return;const e=Ie(),t=r==null?void 0:r.meta,n=(K=t==null?void 0:t.xp)!=null?K:0,s=je(n),a=s.span>0?Math.round(s.intoLevel/s.span*100):0,o=(z=(X=t==null?void 0:t.unlocked)==null?void 0:X.length)!=null?z:0,c=t!=null&&t.startedAt?Math.floor((Date.now()-t.startedAt*1e3)/864e5)+1:1,l=e.photoUrl?`<img class="pf-ava" src="${e.photoUrl}" alt="" referrerpolicy="no-referrer">`:'<span class="pf-ava pf-ava-ph">🐕</span>',u=(Z=r==null?void 0:r.bones)!=null?Z:0,i=(Q=t==null?void 0:t.crystals)!=null?Q:0,T=r?`${r.energy}/${r.energyMax}`:"—";p("screen").innerHTML=`
     <div class="page">
-      <h2 class="page-h">🪪 Паспорт Кинолога</h2>
+      <div class="page-head"><h2 class="page-h">🪪 Паспорт Кинолога</h2></div>
       <section class="pf-head">
         ${l}
         <div class="pf-id">
