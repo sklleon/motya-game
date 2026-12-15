@@ -52,7 +52,7 @@ var se=Math.pow;var m=(e,t,n)=>new Promise((s,a)=>{var o=u=>{try{l(n.next(u))}ca
         <p>Скоро здесь появятся кристаллы, ускорители и наборы костей.</p>
         <p class="page-note">Готовим — загляни позже.</p>
       </div>
-    </div>`}function Ce(){var K,X,z,Z,Q,ee,te,ne;if(h!=="profile")return;const e=Ie(),t=r==null?void 0:r.meta,n=(K=t==null?void 0:t.xp)!=null?K:0,s=je(n),a=s.span>0?Math.round(s.intoLevel/s.span*100):0,o=(z=(X=t==null?void 0:t.unlocked)==null?void 0:X.length)!=null?z:0,c=t!=null&&t.startedAt?Math.floor((Date.now()-t.startedAt)/864e5)+1:1,l=e.photoUrl?`<img class="pf-ava" src="${e.photoUrl}" alt="" referrerpolicy="no-referrer">`:'<span class="pf-ava pf-ava-ph">🐕</span>',u=(Z=r==null?void 0:r.bones)!=null?Z:0,i=(Q=t==null?void 0:t.crystals)!=null?Q:0,T=r?`${r.energy}/${r.energyMax}`:"—";p("screen").innerHTML=`
+    </div>`}function Ce(){var K,X,z,Z,Q,ee,te,ne;if(h!=="profile")return;const e=Ie(),t=r==null?void 0:r.meta,n=(K=t==null?void 0:t.xp)!=null?K:0,s=je(n),a=s.span>0?Math.round(s.intoLevel/s.span*100):0,o=(z=(X=t==null?void 0:t.unlocked)==null?void 0:X.length)!=null?z:0,c=t!=null&&t.startedAt?Math.floor((Date.now()-t.startedAt*1e3)/864e5)+1:1,l=e.photoUrl?`<img class="pf-ava" src="${e.photoUrl}" alt="" referrerpolicy="no-referrer">`:'<span class="pf-ava pf-ava-ph">🐕</span>',u=(Z=r==null?void 0:r.bones)!=null?Z:0,i=(Q=t==null?void 0:t.crystals)!=null?Q:0,T=r?`${r.energy}/${r.energyMax}`:"—";p("screen").innerHTML=`
     <div class="page">
       <h2 class="page-h">🪪 Паспорт Кинолога</h2>
       <section class="pf-head">
